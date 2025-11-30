@@ -1,0 +1,14 @@
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/bin/Debug/net9.0/MyFirstProgram
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/bin/Debug/net9.0/MyFirstProgram.deps.json
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/bin/Debug/net9.0/MyFirstProgram.runtimeconfig.json
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/bin/Debug/net9.0/MyFirstProgram.dll
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/bin/Debug/net9.0/MyFirstProgram.pdb
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.GeneratedMSBuildEditorConfig.editorconfig
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.AssemblyInfoInputs.cache
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.AssemblyInfo.cs
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.csproj.CoreCompileInputs.cache
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.dll
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/refint/MyFirstProgram.dll
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.pdb
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.genruntimeconfig.cache
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/ref/MyFirstProgram.dll
