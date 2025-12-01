@@ -1,0 +1,15 @@
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/bin/Debug/net9.0/Number Guessing Game
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/bin/Debug/net9.0/Number Guessing Game.deps.json
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/bin/Debug/net9.0/Number Guessing Game.runtimeconfig.json
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/bin/Debug/net9.0/Number Guessing Game.dll
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/bin/Debug/net9.0/Number Guessing Game.pdb
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/Number Guessing Game.GeneratedMSBuildEditorConfig.editorconfig
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/Number Guessing Game.AssemblyInfoInputs.cache
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/Number Guessing Game.AssemblyInfo.cs
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/Number Guessing Game.csproj.CoreCompileInputs.cache
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/Number Guessing Game.sourcelink.json
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/Number Guessing Game.dll
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/refint/Number Guessing Game.dll
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/Number Guessing Game.pdb
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/Number Guessing Game.genruntimeconfig.cache
+/home/min-thein-kyaw/Desktop/Test_project/Number Guessing Game/obj/Debug/net9.0/ref/Number Guessing Game.dll
