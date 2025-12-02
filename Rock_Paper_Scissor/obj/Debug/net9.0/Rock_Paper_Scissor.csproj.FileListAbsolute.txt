@@ -1,0 +1,15 @@
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/Rock_Paper_Scissor.GeneratedMSBuildEditorConfig.editorconfig
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/Rock_Paper_Scissor.AssemblyInfoInputs.cache
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/Rock_Paper_Scissor.AssemblyInfo.cs
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/Rock_Paper_Scissor.csproj.CoreCompileInputs.cache
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/Rock_Paper_Scissor.sourcelink.json
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/bin/Debug/net9.0/Rock_Paper_Scissor
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/bin/Debug/net9.0/Rock_Paper_Scissor.deps.json
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/bin/Debug/net9.0/Rock_Paper_Scissor.runtimeconfig.json
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/bin/Debug/net9.0/Rock_Paper_Scissor.dll
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/bin/Debug/net9.0/Rock_Paper_Scissor.pdb
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/Rock_Paper_Scissor.dll
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/refint/Rock_Paper_Scissor.dll
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/Rock_Paper_Scissor.pdb
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/Rock_Paper_Scissor.genruntimeconfig.cache
+/home/min-thein-kyaw/Desktop/Test_project/Rock_Paper_Scissor/obj/Debug/net9.0/ref/Rock_Paper_Scissor.dll
