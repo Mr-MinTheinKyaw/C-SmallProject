@@ -12,3 +12,4 @@
 /home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.pdb
 /home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.genruntimeconfig.cache
 /home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/ref/MyFirstProgram.dll
+/home/min-thein-kyaw/Desktop/Test_project/MyFirstProgram/obj/Debug/net9.0/MyFirstProgram.sourcelink.json

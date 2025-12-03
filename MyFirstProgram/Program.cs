@@ -15,7 +15,8 @@ namespace MyFirstProgram
             double hypotenuse = Math.Sqrt(Math.Pow(sideA, 2) + Math.Pow(sideB, 2));
 
             Console.WriteLine("The length of the hypotenuse is: " + hypotenuse);
+            
             Console.ReadKey();
         }
     }
-}
+} 

@@ -1,0 +1,15 @@
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/bin/Debug/net9.0/calculator_program
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/bin/Debug/net9.0/calculator_program.deps.json
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/bin/Debug/net9.0/calculator_program.runtimeconfig.json
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/bin/Debug/net9.0/calculator_program.dll
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/bin/Debug/net9.0/calculator_program.pdb
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/calculator_program.GeneratedMSBuildEditorConfig.editorconfig
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/calculator_program.AssemblyInfoInputs.cache
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/calculator_program.AssemblyInfo.cs
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/calculator_program.csproj.CoreCompileInputs.cache
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/calculator_program.sourcelink.json
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/calculator_program.dll
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/refint/calculator_program.dll
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/calculator_program.pdb
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/calculator_program.genruntimeconfig.cache
+/home/min-thein-kyaw/Desktop/Test_project/calculator_program/obj/Debug/net9.0/ref/calculator_program.dll
